@@ -1,6 +1,13 @@
 {
     "books": [
         {
+            "title": "டிசம்பர் 2026",
+            "date": "Dec, 2026",
+            "bookid": "6B9E480C-6AB4-46DC-870E-AE63A6AC7957",
+            "image": "https://github.com/tamilmarxist/MarxistTamilEbooks/raw/master/images/december_2026.webp",
+            "epub": "https://github.com/tamilmarxist/MarxistTamilEbooks/raw/master/books/december_2026.epub"
+        },
+        {
             "title": "நவம்பர் 2026",
             "date": "Nov, 2026",
             "bookid": "3E7D8CA6-09A3-432C-A125-6B98FBB7CDBD",
